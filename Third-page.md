@@ -1,1 +1,1 @@
-Here's the third page with a link to the second page.
+Here's the third page with a link to [the second page](https://github.com/BingoRUS/wikitest/wiki/Second-page).
